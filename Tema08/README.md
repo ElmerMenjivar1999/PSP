@@ -2,7 +2,7 @@
 
 Práctica de FP DAM en la que se configuran y comprueban los principales servicios y protocolos de red. El enunciado está pensado para Windows (XAMPP, CMD), pero **todo se ha realizado en Debian GNU/Linux**, usando las herramientas equivalentes de Linux.
 
-- **Autor:** [Tu nombre]
+- **Autor:** Elmer Menjivar 
 - **Sistema operativo:** Debian GNU/Linux
 - **Fecha:** diciembre de 2026
 
