@@ -1,0 +1,30 @@
+pipeline{
+    //agente donde se ejecuta la pipe(si es un dockerfile)
+    agent any
+    //Variables de entorno para la ejecución de la pipe
+    environment{
+        APP_NAME="mi_aplicacion"
+        ENV="desarrollo"
+        IP="10.67.33.33"
+    }
+    stages{
+        stage('Paso 1'){
+            steps{
+                script{
+                    if (env.APP_NAME=="mi_aplicacion"){
+                        echo "Desplegando"
+                    }else{
+                        echo "Error"
+                    }
+                }
+            }
+        }
+        stage('crear un archivo'){
+            steps{
+                script{
+                    writeFile file: 'archivo.txt',text:"Hola mundo"
+                }
+            }
+        }
+    }
+}
